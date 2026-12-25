@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+I am a master's student in Statistics at Fudan University. My research focuses on general agents, coding agents, and co-work agents.
+
 ## Publications
 
 **Skill2Env: Capability-Oriented Environment Synthesis from Skills for General Agents**<br>
@@ -25,5 +27,5 @@ Xiao-Wen Yang, **Weiyi Xu**, Wen Da, Hang Xu, Canwei Li, Hong-Jie You, Pusen Don
 
 ## Internships
 
-- **Xiaohongshu**, Foundation Model Post-training Intern, Environment Scaling, Mar 2026 – Nov 2026
-- **Shanghai AI Laboratory**, Foundation Model Pre-training Intern, Large Language Model Center, Aug 2025 – Jan 2026
+- **Xiaohongshu**, Foundation Model Post-training Intern, Mar 2026 – Nov 2026
+- **Shanghai AI Laboratory**, Foundation Model Pre-training Intern, Aug 2025 – Jan 2026
